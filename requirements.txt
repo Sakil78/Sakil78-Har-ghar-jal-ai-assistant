@@ -1,0 +1,14 @@
+# Streamlined requirements for Streamlit Cloud (Python 3.13 compatible)
+streamlit
+google-generativeai
+chromadb==0.3.26
+sentence-transformers
+pandas
+numpy
+python-dotenv
+requests
+beautifulsoup4
+pypdf
+python-docx
+nltk
+pydantic<2.0
